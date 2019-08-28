@@ -10,6 +10,7 @@
 - vim 
   - https://github.com/jacqueswww/vim-vyper
 - Visual Code 
+  - https://marketplace.visualstudio.com/items?itemName=tintinweb.vscode-vyper
   - https://github.com/tintinweb/vscode-vyper (Also in extension store)
   - https://github.com/p-/vscode-vyper
 - Sublime
