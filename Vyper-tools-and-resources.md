@@ -85,6 +85,9 @@
 - Computable Protocol
   - https://github.com/computablelabs/computable
   - https://www.computable.io/
+- Stablecoin Swap
+  - https://github.com/stablecoinswap/stablecoinswap-contracts
+  - https://stablecoinswap.io/
 
 # Books
  - Mastering Ethereum Chapter 8 https://www.oreilly.com/library/view/mastering-ethereum/9781491971932/ | https://github.com/ethereumbook/ethereumbook/blob/develop/08smart-contracts-vyper.asciidoc
