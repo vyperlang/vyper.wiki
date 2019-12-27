@@ -43,7 +43,8 @@
     - https://vyper.readthedocs.io/
  - Vyperhub
    - https://contracts.vyperhub.io/
- - Awesome Vyper list https://github.com/spadebuilders/awesome-vyper
+ - Awesome Vyper list
+    - https://github.com/spadebuilders/awesome-vyper
  - Additional notes install on MacOS  
     - https://www.codementor.io/mandarvaze/how-to-install-vyper-using-pyenv-and-virtualenv-on-macos-jz2ghksd4
  - ERC721 Vyper Implementation of Non Fungabile Tokens
