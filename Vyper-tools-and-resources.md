@@ -24,9 +24,8 @@
 - cryptofex
   - https://cryptofex.io/download/
 ### Frameworks
- - Populus (Deprecated)
-   - https://github.com/ethereum/populus
-   - http://populus.readthedocs.io/en/latest/viper_support.html
+ - Brownie
+  - https://github.com/iamdefinitelyahuman/brownie
  - Embark
    - https://embark.status.im/
  - Truffle (compatible)
