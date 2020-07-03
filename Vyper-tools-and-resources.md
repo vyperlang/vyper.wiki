@@ -25,7 +25,7 @@
   - https://cryptofex.io/download/
 ### Frameworks
  - Brownie
-  - https://github.com/iamdefinitelyahuman/brownie
+   - https://github.com/eth-brownie/brownie
  - Embark
    - https://embark.status.im/
  - Truffle (compatible)
