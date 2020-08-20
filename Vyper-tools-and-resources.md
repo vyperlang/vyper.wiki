@@ -72,6 +72,10 @@
   - https://medium.com/swlh/ethereum-ditching-solidity-for-vyper-6db70fd7754
 
 # Honourable Project Mentions
+- Curve Decentralised Stablecoin Exchange
+  - https://www.curve.fi/contracts
+  - https://github.com/curvefi/curve-contract
+  - https://www.curve.fi/
 - Uniswap Decentralised Exchange
   - https://github.com/Uniswap/contracts-vyper
   - https://uniswap.info/
