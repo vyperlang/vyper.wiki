@@ -40,6 +40,8 @@
 #  Tutorials / Articles :book: :bookmark: 
  - Official Documentation  
     - https://vyper.readthedocs.io/
+ - Vyper.fun
+   - https://vyper.fun?ref=vyperlang
  - Vyperhub
    - https://contracts.vyperhub.io/
  - Awesome Vyper list
