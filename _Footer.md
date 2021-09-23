@@ -1,1 +1,1 @@
-@copy; Vyper Foundation
+&copy; Vyper Foundation
