@@ -1,5 +1,7 @@
 #  Vyper tools :wrench: :snake: 
 
+Note: this page is no longer actively maintained. For a more up to date list of resources, please visit https://docs.vyperlang.org/en/latest/resources.html.
+
 ### Online IDE
  - https://remix.ethereum.org/ or https://remix.vyper.live/ (Uses vyper-remix plugin, click on Vyper under Settings/Plugin tab).
  - https://vyper.online/
